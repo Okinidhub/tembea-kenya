@@ -1,0 +1,56 @@
+#nav ul{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    background-color: aqua;
+    text-transform: capitalize;
+    padding: 1%;
+}
+#nav a{
+    text-decoration:darkcyan;
+    color:red;
+
+}
+#home{
+    background-image: linear-gradient(rgba(28, 27, 27, 0.381),rgba(40, 38, 38, 0.13),rgba(40, 39, 39, 0.189)),url("https://images.pexels.com/photos/26744674/pexels-photo-26744674.jpeg");
+    height: 80vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 0%;
+    color: aliceblue;
+    text-align: center;
+}
+#home h1{
+    padding-top: 10%;
+
+}
+#about {
+    display: flex;
+}
+.one {
+    width: 40vw;
+    padding: 5%;
+    font-family: sans-serif;
+}
+.two {
+    width: 50vw;
+    padding: 2%;
+}
+.two img{
+    width: 40vw;
+    border-radius: 1000%;
+}
+#blog  img{
+    width: 20vh;
+    height: 200px;
+    page-break-after: 2%;
+}
+.blog {
+    font-family: sans-serif;
+    text-align: center;
+    display: flex;
+}
+#blog {
+    padding:1%;
+    border-radius: black 1px dashed;
+}
